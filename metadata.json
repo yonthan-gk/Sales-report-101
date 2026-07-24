@@ -1,0 +1,6 @@
+{
+  "name": "Restaurant Management System",
+  "description": "Multi-branch restaurant operations management for sales, inventory, recipe costing, automatic stock deduction, physical variance, purchases, expenses, payroll, and profitability analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

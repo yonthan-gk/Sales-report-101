@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Quicksand', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --color-sage-50: #F4F7F5;
+  --color-sage-100: #EBF0EC;
+  --color-sage-200: #D3DDD5;
+  --color-sage-300: #ABBEAF;
+  --color-sage-500: #6B7F6F;
+  --color-sage-600: #5A6D5D;
+  --color-sage-700: #4A5A4D;
+  --color-sage-800: #3C4A3E;
+  --color-sage-900: #2C372E;
+
+  --color-cream-50: #FAF8F5;
+  --color-cream-100: #F7F5F0;
+  --color-cream-200: #ECE8DF;
+  --color-cream-300: #E5E1D8;
+
+  --color-sand-500: #D4A373;
+  --color-sand-600: #C28E5E;
+  --color-sand-100: #FAF2EB;
+
+  --color-charcoal-900: #2D3436;
+  --color-charcoal-700: #485154;
+  --color-taupe-500: #8A857C;
+}
+
+body {
+  font-family: 'Quicksand', sans-serif;
+  background-color: #F7F5F0;
+  color: #2D3436;
+}
